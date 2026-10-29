@@ -1,0 +1,5 @@
+# Keras model files
+*.keras
+
+# Pickle files
+*.pkl
