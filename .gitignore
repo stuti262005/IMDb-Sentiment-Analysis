@@ -1,1 +1,32 @@
+# Large zip archives & datasets
 *.zip
+aclImdb/
+
+# Trained model weights & checkpoints
+*.keras
+*.h5
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoint-*/
+results/
+distilbert_negation_ft/
+
+# Serialized vocabularies & caches
+*.pkl
+*.pickle
+
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env/
+env/
+venv/
+.venv/
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
